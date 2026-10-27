@@ -1,5 +1,9 @@
 # Change log
 
+## 10.0.0
+
+[Full list of changes on the ONLYOFFICE documentation](https://api.onlyoffice.com/docs/office-api/more-information/changelog/#version-100)
+
 ## 9.4.0
 
 [Full list of changes on the ONLYOFFICE documentation](https://api.onlyoffice.com/docs/office-api/more-information/changelog/#version-94)
@@ -110,7 +114,8 @@
 * Methods for setting text properties
 * Methods for moving a cursor
 * RGB color methods
-* Added the `nWidth`and `nHeight` parameters to the ApiPictureForm/SetImage method of Text document API.
+* Added the `nWidth`and `nHeight` parameters to the ApiPictureForm/SetImage
+  method of Text document API.
 
 ### Spreadsheet editor
 
@@ -126,23 +131,30 @@
 
 ### Security
 
-* Fixed the ability to add third-party images to a document when executing a script through Document Builder.
-* Fixed Heap Buffer Overflow in the "WriteString" method in the "core/DesktopEditor/fontengine/MemoryStream.h" file.
-* Fixed the **CZipEmbed::open** and **CZipEmbed::addFile** methods which allow writing data to a file for an arbitrary directory.
+* Fixed the ability to add third-party images to a document when executing
+  a script through Document Builder.
+* Fixed Heap Buffer Overflow in the "WriteString" method in the
+  "core/DesktopEditor/fontengine/MemoryStream.h" file.
+* Fixed the **CZipEmbed::open** and **CZipEmbed::addFile** methods which allow
+  writing data to a file for an arbitrary directory.
 
 ### Document editor
 
 * Added the sUserId parameter for methods that add objects to the document.
 * Added methods for determining page width and height.
-* Added a method for setting Drawing directly through an object of the **ApiDocument** class: **AddDrawingToPage**
-* Added methods for easy installation of forms into a document. **SetFormsData**, **GetFormsData**.
-* The **ApiBullet** class has been removed. Working with numbered lists is performed through objects of the **ApiNumbering** class.
+* Added a method for setting Drawing directly through an object of the
+  **ApiDocument** class: **AddDrawingToPage**
+* Added methods for easy installation of forms into a document.
+  **SetFormsData**, **GetFormsData**.
+* The **ApiBullet** class has been removed. Working with numbered lists is
+  performed through objects of the **ApiNumbering** class.
 
 ### Spreadsheet editor
 
 * Added a class and methods for working with the Freeze Panes feature. **ApiFreezePanes**
 * Added a class for working with characters in objects containing text. **ApiCharacters**.
-* The classes representing interaction with comments and responses to comments have been improved. **ApiComment**, **ApiCommentReply**.
+* The classes representing interaction with comments and responses to comments
+  have been improved. **ApiComment**, **ApiCommentReply**.
 
 ## 7.5.0
 
@@ -176,7 +188,8 @@
 
 ### Slide methods
 
-* Accessing a cell by index **oWorksheet.GetCells(0, 0);** has been deprecated. `Bug #59741`
+* Accessing a cell by index **oWorksheet.GetCells(0, 0);** has been deprecated.
+  `Bug #59741`
 
 * A lot of new methods for different objects.
 * More details in the documentation [here](https://api.onlyoffice.com/docs/office-api/more-information/changelog/#version-74)
