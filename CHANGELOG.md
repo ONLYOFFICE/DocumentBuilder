@@ -1,5 +1,9 @@
 # Change log
 
+## 10.0.5
+
+[Full list of changes on the ONLYOFFICE documentation](https://api.onlyoffice.com/docs/office-api/more-information/changelog/#version-1005)
+
 ## 10.0.0
 
 [Full list of changes on the ONLYOFFICE documentation](https://api.onlyoffice.com/docs/office-api/more-information/changelog/#version-100)
